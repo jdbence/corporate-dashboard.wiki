@@ -1,5 +1,3 @@
-#Web Server Installation Steps : HTTP
-
 ## Warning
 This is basic install without security layer
 
