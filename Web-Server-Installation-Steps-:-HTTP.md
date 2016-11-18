@@ -50,7 +50,7 @@ Ubuntu 15.10 / Ubuntu 14.04 LTS
 ### Add sokikom.com.conf
     sudo vi /etc/apache2/sites-available/sokikom.com.conf
 
-`<apache2_config>`
+[`<apache2_config>`](https://github.com/jdbence/corporate-dashboard/wiki/Apache-HTTP-:-sokikom.com.conf)
 > You can also use cat
 
 ### Setup apache config
